@@ -1,13 +1,13 @@
 <div align="center">
 
-# 👁️‍🗨️ Real-Time Face Detection & Background Blur  
+#  Real-Time Face Detection & Background Blur  
 ### *OpenCV project for detecting faces and blurring the background in live video*
 
 </div>
 
 ---
 
-## 📌 Overview
+##  Overview
 
 This project demonstrates a **real-time computer vision system** using **OpenCV** that:
 
@@ -20,7 +20,7 @@ This effect is similar to the “Portrait Mode” blur found in many modern came
 
 ---
 
-## 🎯 Project Purpose
+##  Project Purpose
 
 The goal of this project is to explore:
 
@@ -37,7 +37,7 @@ This makes the project lightweight and suitable even for low-performance hardwar
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Python 3**
 - **OpenCV (cv2)**  
@@ -45,7 +45,7 @@ This makes the project lightweight and suitable even for low-performance hardwar
 
 ---
 
-## 🚀 How It Works
+##  How It Works
 
 1. The webcam captures video frames.
 2. Each frame is converted to grayscale for fast detection.
@@ -58,7 +58,7 @@ This makes the project lightweight and suitable even for low-performance hardwar
 
 ---
 
-## 📷 Demo Output (Concept)
+##  Demo Output (Concept)
 
 | Original Frame | Processed Frame |
 |----------------|-----------------|
@@ -66,7 +66,7 @@ This makes the project lightweight and suitable even for low-performance hardwar
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 1. Install dependencies:
 
